@@ -65,30 +65,3 @@ $ python evaluate.py --mix_json 'data/tt/mix.json' --model_path 'exp/temp/temp_b
 ```
 
 
-
-## Result
-
-
-We achive SI-SNRi **19.84dB** when L=4 (encoder kernel length)
-
-You can check the separated audio samples in the result directory.
-
-
-## Reference
-
-
-https://github.com/kaituoxu/Conv-TasNet
-
-https://github.com/ujscjj/DPTNet
-
-
-使用 Acrobat 扩展程序执行更多操作
-
-
-使用 AI 进行总结
-
-
-就页面内容询问 AI
-
-
-转换为 PDF
